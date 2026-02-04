@@ -1,0 +1,29 @@
+{
+  "locations": [
+    {
+      "id": "loc_1",
+      "name": "park",
+      "area": 1300
+    },
+    {
+      "id": "loc_2",
+      "name": "compound",
+      "area": 900
+    },
+    {
+      "id": "loc_3",
+      "name": "forest",
+      "area": 3000
+    },
+    {
+      "id": "loc_4",
+      "name": "shrubbery",
+      "area": 150
+    },
+    {
+      "id": "loc_5",
+      "name": "behind you",
+      "area": 1
+    }
+  ]
+}

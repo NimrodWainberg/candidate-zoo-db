@@ -1,0 +1,250 @@
+.animalCardContainer {
+  position: relative;
+  background: white;
+  border-radius: 16px;
+  box-shadow:
+    0 4px 6px -1px rgba(0, 0, 0, 0.1),
+    0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-height: 400px;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+  border: 1px solid #e5e7eb;
+}
+
+.animalCardContainer:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  border-color: #d1d5db;
+}
+
+.animalCardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.animalCardDeleteButton {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: #fee2e2;
+  color: #ef4444;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  transition: all 0.2s;
+  z-index: 10;
+}
+
+.animalCardDeleteButton:hover {
+  background-color: #fecaca;
+  color: #dc2626;
+  transform: scale(1.1);
+}
+
+.animalCardIconContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 0;
+  flex-grow: 1;
+}
+
+.animalCardIconContainer svg {
+  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.1));
+  transition: transform 0.3s ease;
+}
+
+.animalCardContainer:hover .animalCardIconContainer svg {
+  transform: scale(1.1) rotate(5deg);
+}
+
+.animalCardDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.animalCardTextContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.animalCardTitle {
+  font-size: 28px;
+  font-weight: 800;
+  color: #111827;
+  margin: 0;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.animalCardSubtitle {
+  font-size: 15px;
+  color: #6b7280;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 500;
+}
+
+.animalCardExtra {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.extraBadge {
+  background-color: #f3f4f6;
+  color: #4b5563;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  border: 1px solid #e5e7eb;
+}
+
+.animalCardStats {
+  background-color: #f9fafb;
+  border-radius: 8px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.statRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  font-weight: 500;
+  color: #374151;
+}
+
+.hungerBarContainer {
+  width: 100%;
+  height: 8px;
+  background-color: #e5e7eb;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-top: 4px;
+}
+
+.hungerBarFill {
+  height: 100%;
+  transition: width 1s linear;
+}
+
+.hungerBarFill.mood-happy {
+  background: #10b981;
+}
+
+.hungerBarFill.mood-neutral {
+  background: #13986c;
+}
+
+.hungerBarFill.mood-grumpy {
+  background: #f59e0b;
+}
+
+.hungerBarFill.mood-dead {
+  background: #ef4444;
+}
+
+.moodBadge {
+  padding: 4px 10px;
+  border-radius: 800px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+.mood-happy {
+  background-color: #d1fae5;
+  color: #059669;
+}
+.mood-neutral {
+  background-color: #f3f4f6;
+  color: #4b5563;
+}
+.mood-grumpy {
+  background-color: #ffedd5;
+  color: #c2410c;
+}
+.mood-dead {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+.animalCardControls {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 12px;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.feedButton {
+  padding: 8px 16px;
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.feedButton:hover:not(:disabled) {
+  background-color: #2563eb;
+}
+
+.feedButton:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.animalCardLocationSelect {
+  height: 36px;
+  margin: 0;
+}
+
+select {
+  border-radius: 10px;
+  padding: 0 32px 0 12px;
+  border: 1px solid #d1d5db;
+  color: #374151;
+  font-size: 14px;
+  cursor: pointer;
+  background-position: right 16px center;
+  transition: all 0.2s;
+}
+
+select:hover {
+  border-color: #9ca3af;
+}
+
+select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.1);
+}

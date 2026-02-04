@@ -1,0 +1,73 @@
+.confirmationModalContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(4px);
+  z-index: 1000;
+}
+
+.confirmationModalContent {
+  width: 90%;
+  max-width: 400px;
+  background-color: white;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.confirmationModalContent h3 {
+  margin: 0;
+  color: #1f2937;
+  font-size: 1.25rem;
+}
+
+.confirmationModalContent p {
+  margin: 0;
+  color: #4b5563;
+  line-height: 1.5;
+}
+
+.confirmationModalButtons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.confirmationModalButton {
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 0.875rem;
+  transition: all 0.2s;
+}
+
+.confirmationModalButton.cancel {
+  background-color: #f3f4f6;
+  color: #374151;
+}
+
+.confirmationModalButton.cancel:hover {
+  background-color: #e5e7eb;
+}
+
+.confirmationModalButton.confirm {
+  background-color: #ef4444;
+  color: white;
+}
+
+.confirmationModalButton.confirm:hover {
+  background-color: #dc2626;
+}

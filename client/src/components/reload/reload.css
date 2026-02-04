@@ -1,0 +1,25 @@
+.clearButton {
+  background-color: white;
+  border: 1px solid #e2e8f0;
+  height: 42px;
+  width: 42px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #64748b;
+}
+
+.clearButton:hover {
+  background-color: #f8fafc;
+  color: #334155;
+  border-color: #cbd5e1;
+  transform: translateY(-1px);
+}
+
+.clearButton:active {
+  transform: translateY(0);
+}

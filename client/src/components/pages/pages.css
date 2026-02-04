@@ -1,0 +1,34 @@
+.pagesContainer {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  margin: 30px 0;
+}
+
+.pageLink {
+  padding: 8px 12px;
+  text-decoration: none;
+  color: #1a73e8;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+  user-select: none;
+}
+
+.pageLink:hover:not(.active):not(.disabled) {
+  background-color: #f1f3f4;
+}
+
+.pageLink.active {
+  background-color: #1a73e8;
+  color: white;
+  cursor: default;
+  font-weight: 500;
+}
+
+.pageLink.disabled {
+  color: #5f6368;
+  opacity: 0.5;
+  cursor: default;
+}
